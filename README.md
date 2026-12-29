@@ -1,69 +1,37 @@
-<div align="center">
+<a href="https://whoisren.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Suma Renata Wijaya — Data, AI &amp; Product. Open my portfolio."></a>
 
-<img width="100%" src="assets/banner.svg"/>
+I'm **Suma**, also known as Ren. I lead tech at [SadarLayar](https://sadarlayar.id/) in Bandung. I rebuilt our website for students and schools, and I’m reworking Lumif to help people change their screen habits.
 
-<h3>Aspiring Project Manager · Data Specialist Intern @IPDN · Bandung, Indonesia</h3>
+### Top picks
 
-<a href="https://whoisren.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-1a1a1a?style=flat-square&labelColor=1E3A8A&color=1a1a1a"/></a>
-<a href="https://linkedin.com/in/sumarenata"><img src="https://img.shields.io/badge/LINKEDIN-1a1a1a?style=flat-square&labelColor=1E3A8A&color=1a1a1a"/></a>
+<p align="center">
+  <a href="https://sadarlayar.id/"><img src="assets/sadarlayar.svg" width="32%" alt="SadarLayar — digital wellbeing for schools and students"></a>
+  <a href="https://github.com/renit21c/Braveler"><img src="assets/braveler.svg" width="32%" alt="Braveler — plan a trip through Bandung on a budget"></a>
+  <a href="nightsight.md"><img src="assets/nightsight.svg" width="32%" alt="NightSight AI — restore low-light CCTV footage"></a>
+  <br>
+  <a href="https://github.com/renit21c/SIPAK"><img src="assets/sipak.svg" width="32%" alt="SIPAK — trace case summaries back to the evidence"></a>
+  <a href="https://github.com/renit21c/JejakBakti"><img src="assets/jejakbakti.svg" width="32%" alt="JejakBakti — map research across Indonesian provinces"></a>
+  <a href="https://github.com/renit21c/SummaPass"><img src="assets/summapass.svg" width="32%" alt="SummaPass — reserve seats and issue QR tickets"></a>
+</p>
 
-</div>
+<details>
+<summary><strong>Behind the scenes</strong> · Projects and tools</summary>
 
-<br>
+- **SadarLayar** · Students can assess their screen habits and revisit results. Schools can request workshops.
+- **Braveler** · I used TF-IDF and beam search to turn 62 Bandung destinations into itineraries that fit a visitor’s time and budget. [Try the planner](https://braveler.streamlit.app/)
+- **NightSight AI** · I paired a U-Net with DnCNN in PyTorch to brighten dark footage and reduce noise.
+- **SIPAK** · I translated disciplinary regulations into review rules. Reviewers can check the evidence behind each AI suggestion.
+- **JejakBakti** · I used OCR, SQLite and IndoBERT to map 11,830 publications across seven topics.
+- **SummaPass** · My ticketing prototype holds seats for ten minutes and issues a scannable QR ticket after simulated payment.
 
-## About
+</details>
 
-Final year Informatics Engineering student at UIN Sunan Gunung Djati Bandung, currently working as a Data Specialist Intern at IPDN. I move between leading teams as a project manager and building things hands on, from machine learning models to full stack web and mobile apps.
+### GitHub activity
 
-Currently building a hybrid IndoBERT + LSTM model for stock price prediction as my undergraduate thesis, and previously worked as a Project Manager in SCRUM based software teams.
+<a href="https://github.com/renit21c?tab=overview"><img src="assets/activity.svg" width="100%" alt="GitHub contributions over the past year, current and longest daily streaks, and weekly activity"></a>
 
-<br>
-
-## Tech Stack & Tools
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=googleworkspace&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-<img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white"/>
-
-</div>
-
-<br>
-
-## Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [SIPK Praja](https://github.com/renit21c/-Web-SIPAK) | AI assisted case management and disciplinary investigation system for IPDN | React · Laravel · FastAPI · PostgreSQL |
-| [Cikanyere Ville](https://github.com/renit21c/-Web-CikanyereVille) | Digital village portal for Desa Cikanyere with an admin dashboard | JavaScript · Node.js · Supabase |
-| [Obatin](https://github.com/renit21c/-MobileApp-Obatin) | Medication reminder app for elderly users with a caregiver view | Flutter · Dart |
-| [Classification Model](https://github.com/renit21c/-ML-ClassificationModel) | Supervised model distinguishing oranges from grapefruits | Python · scikit-learn |
-| [K-Means Clustering](https://github.com/renit21c/-ML-KMeans) | Unsupervised clustering on VCT 26 Valorant player stats | Python |
-
-<br>
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=renit21c&theme=tokyonight&hide_border=true&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&text=ffffff"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-Reach me through my [portfolio](https://whoisren.vercel.app/) or [LinkedIn](https://linkedin.com/in/sumarenata).
-
-</div>
+<p align="center">
+  <a href="https://whoisren.vercel.app/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/sumarenata/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:sumastudy101@gmail.com">Email</a>
+</p>
