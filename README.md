@@ -1,4 +1,9 @@
-<a href="https://whoisren.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Suma Renata Wijaya — Data, AI &amp; Product. Open my portfolio."></a>
+<a href="https://whoisren.vercel.app/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.svg">
+    <img src="assets/renflix.svg" width="100%" alt="RENFLIX — Suma Renata Wijaya — Data, AI &amp; Product. Open my portfolio.">
+  </picture>
+</a>
 
 I'm **Suma**, also known as Ren. I lead tech at [SadarLayar](https://sadarlayar.id/) in Bandung. I rebuilt our website for students and schools, and I’m reworking Lumif to help people change their screen habits.
 
@@ -25,6 +30,12 @@ I'm **Suma**, also known as Ren. I lead tech at [SadarLayar](https://sadarlayar.
 - **SummaPass** · My ticketing prototype holds seats for ten minutes and issues a scannable QR ticket after simulated payment.
 
 </details>
+
+### Tech stack
+
+<p align="center">
+  <img src="assets/stack/python.svg" width="42" height="42" alt="Python" title="Python">&nbsp;&nbsp; <img src="assets/stack/pytorch.svg" width="42" height="42" alt="PyTorch" title="PyTorch">&nbsp;&nbsp; <img src="assets/stack/scikitlearn.svg" width="42" height="42" alt="scikit-learn" title="scikit-learn">&nbsp;&nbsp; <img src="assets/stack/fastapi.svg" width="42" height="42" alt="FastAPI" title="FastAPI">&nbsp;&nbsp; <img src="assets/stack/postgresql.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp; <img src="assets/stack/supabase.svg" width="42" height="42" alt="Supabase" title="Supabase">&nbsp;&nbsp; <img src="assets/stack/typescript.svg" width="42" height="42" alt="TypeScript" title="TypeScript">&nbsp;&nbsp; <img src="assets/stack/react.svg" width="42" height="42" alt="React" title="React">&nbsp;&nbsp; <img src="assets/stack/nextjs.svg" width="42" height="42" alt="Next.js" title="Next.js">&nbsp;&nbsp; <img src="assets/stack/tailwindcss.svg" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS">&nbsp;&nbsp; <img src="assets/stack/flutter.svg" width="42" height="42" alt="Flutter" title="Flutter">&nbsp;&nbsp; <img src="assets/stack/cloudflare.svg" width="42" height="42" alt="Cloudflare" title="Cloudflare">
+</p>
 
 ### GitHub activity
 
